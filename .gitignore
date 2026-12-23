@@ -1,0 +1,5 @@
+node_modules/
+dist/
+ChartMate.app/
+*.tsbuildinfo
+.DS_Store
