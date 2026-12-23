@@ -4,6 +4,8 @@
 
 Tasks live as cards in a 3D or 2D space, grouped by topic and linked to each other. Runs as a native macOS app or in the browser. No account, no cloud, no API key. Türkçe and English.
 
+**[▶ Try it in your browser](https://ygtknglc.github.io/chartmate/)** (best on a computer screen; the local AI, quick note and reminders need the macOS app)
+
 ## ✨ Local AI: turn a short title into a plan
 
 Write a few words about a card, and a Qwen model running on your Mac writes the description and suggests sub-tasks. Tick the ones you want and they become cards on your map.
